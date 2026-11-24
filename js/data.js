@@ -19,28 +19,27 @@ const portfolioOwner = {
     hero: {
         headline: "Hi, I'm Dominique.",
         highlight: "Dominique.",
-        subline: "I design learning experiences and the tools around them, from interactive content to the workflows behind it."
+        subline: "I design experiences, build tools, and find better ways to make things work."
     },
 
     about: [
-        "I'm Dominique, an instructional designer who also works across UX, multimedia, and front-end development. For 10+ years I've built eLearning, simulations, and interactive tools that help people explore and practice complex ideas.",
-        "I enjoy mixing tools and techniques to create experiences that are engaging and memorable, while keeping the design clean and focused."
+    "I'm Dominique, an instructional designer with a background in UX, multimedia, front-end development, and applied AI. I've spent over 10 years creating interactive learning experiences, simulations, and tools that make complex topics easier to understand.",
+    "I like understanding how a process works from start to finish, then finding the steps that can be simplified or automated. Whether it's building a custom tool, automating a tedious workflow, or prototyping a new experience, I'm drawn to practical solutions that make things simpler and more intuitive for the people using them."
     ],
 
     toolkit: [
         { label: "Authoring", tools: ["Articulate Storyline 360", "Articulate Rise 360", "Adobe Captivate"] },
         { label: "Design & Media", tools: ["Adobe Creative Suite", "Canva"] },
-        { label: "Code & Development", tools: ["HTML", "CSS", "JavaScript", "SQL", "Unity 3D"] },
+        { label: "Development", tools: ["HTML", "CSS", "JavaScript", "SQL", "Unity 3D"] },
         { label: "LMS & Standards", tools: ["Blackboard", "Moodle", "Cornerstone (Saba)", "SCORM"] },
         { label: "Workflow", tools: ["Git", "GitHub", "Jira", "MS Project"] },
-        { label: "AI & Emerging Technology", tools: ["ChatGPT", "Claude", "Gemini"] }
+        { label: "Applied AI", tools: ["ChatGPT", "Claude", "Gemini"] }
     ],
 
     stats: [
         { number: 10, suffix: "+", label: "Years of experience" },
         { number: 200, suffix: "+", label: "Learning & media projects" },
-        { number: 50, suffix: "+", label: "Simulations & videos" },
-        { number: 3, suffix: "+", label: "Core disciplines" }
+        { number: 50, suffix: "+", label: "Simulations & videos" }
     ],
 
     contact: {
@@ -75,7 +74,7 @@ const projectKeywords = {
     instructionalDesign: "Instructional Design",
     simulation: "Simulation",
     elearning: "eLearning",
-    ai: "AI Integration",
+    ai: "Applied AI",
     webDesign: "Web Design",
     ux: "UX Design",
     multimedia: "Multimedia Design",
@@ -87,7 +86,11 @@ const projectKeywords = {
     professional: "Professional Project",
     personal: "Personal Project",
     microlearning: "Microlearning",
-    automation: "Automation"
+    automation: "Automation",
+    prototyping: "Rapid Prototyping",
+    systemsDesign: "Systems Design",
+    workflowDesign: "Workflow Design",
+    toolDevelopment: "Tool Development"
 };
 
 //----------------------------------
@@ -113,7 +116,12 @@ const programKeywords = {
     adobe3D: "Adobe Substance 3D / Dimension",
     heygen: "HeyGen",
     geminiApi: "Gemini API",
-    firebase: "Firebase"
+    firebase: "Firebase",
+    animate: "Adobe Animate",
+    elevenlabs: "ElevenLabs",
+    unreal: "Unreal Engine (MetaHuman)",
+    webSpeech: "Web Speech API",
+    aframe: "A-Frame / AR.js"
 };
 
 //----------------------------------
@@ -128,16 +136,17 @@ let data = [
         year: "2025",
         keywords: [
             projectKeywords.microlearning,
-            projectKeywords.instructionalDesign,
-            projectKeywords.webDesign,
+            projectKeywords.toolDevelopment,
             projectKeywords.automation,
-            projectKeywords.personal,
+            projectKeywords.workflowDesign,
+            projectKeywords.instructionalDesign,
+            projectKeywords.personal
         ],
         programs: [
             programKeywords.webDesign
         ],
-        description: "A browser-based tool for building micro-lessons, onboarding snippets, and quick reference cards that export as a single HTML file.",
-        details: "Built to streamline how I create concise learning content, drawing on the microlearning principles I use in my design work. The tool includes an interactive editor for assembling small pieces of content, and it also supports generating slides from JSON for anyone who prefers an automated workflow. For more automated setups, a simple REST API accepts slide data as JSON and returns a ready-to-use HTML deck. Everything runs in the browser and exports as a single HTML file, making it easy to embed in internal sites, LMS modules, or authoring tools that support iframes.",
+        description: "A browser-based app for building micro-lessons and quick reference cards that export as a single HTML file.",
+        details: "I built MicroSnap to simplify how I create short learning content, from quick lessons to reference cards. Users can build slides in an interactive editor, generate them from a JSON file, or send slide data to a REST API that returns a finished deck. Each deck exports as a single HTML file that can be embedded in internal websites, LMS modules, or authoring tools that support iframes.",
         demo: [
             { title: "Visit MicroSnap Builder", link: "https://microsnap-builder.netlify.app" },
             { label: "Sample JSON", link: "https://microsnap-builder.netlify.app/microsnap_example.json" }
@@ -167,8 +176,8 @@ let data = [
             programKeywords.generativeAI,
             programKeywords.heygen
         ],
-        description: "An interactive interview simulation that helps users practice communication skills with a realistic virtual mentor.",
-        details: "A browser-based interview simulation that walks learners through three stages: a prescreen interview, a hiring manager interview, and a team fit interview, each led by its own AI-generated interviewer created with HeyGen. Learners choose an industry (IT, healthcare, or industrial), and the questions are grounded in that field, so they can see how common interview questions stay similar while strong answers shift from one industry to the next. Real-time speech recognition lets learners respond out loud, with responses analyzed for industry-relevant keywords. Along the way, a virtual mentor guides learners, shares tips, and is available to chat, and transcripts can be exported for self-assessment.",   
+        description: "An interview simulation where learners practice answering questions out loud across three stages of the interview process.",
+        details: "Steady Talk grew out of my own need for a low-stakes way to practice interviews out loud and track my progress. Learners choose an industry (IT, healthcare, or industrial) and work through three interview stages: prescreening, hiring manager, and team fit. Speech recognition checks their answers for industry-relevant keywords, a virtual mentor offers tips between stages, and learners can export their transcripts for review. The interviewers and mentor were created using HeyGen.",
         demo: [
             { title: "Visit Steady Talk Simulation", link: "https://dominique-thomas.github.io/steady-talk" }
         ],
@@ -190,11 +199,12 @@ let data = [
         ],
         programs: [
             programKeywords.webDesign,
-            programKeywords.unity,
+            programKeywords.unreal,
+            programKeywords.webSpeech,
             programKeywords.premierePro
         ],
-        description: "A medical simulation where healthcare professionals practice patient interviews with virtual patients in a safe, realistic environment.",
-        details: "Designed as a guided patient-encounter experience where learners interview a virtual patient, select or ask follow-up questions, and receive scenario-based responses. At the end of the encounter, the system delivers a feedback summary highlighting information gathered, missed questions, and communication choices. Built as a web-accessible experience with supporting media edited in Premiere Pro.",
+        description: "A voice-based simulation where learners practice interviewing a virtual patient.",
+        details: "VirtuCare is an experiment in using browser-based speech recognition to support conversation practice. I chose a patient interview as the scenario because it relies heavily on asking questions and gathering information through conversation. Learners speak with one of two randomly selected patients, each with their own personality, lifestyle, and clinical scenarios. Hints are available throughout the conversation, and a final summary highlights what learners covered, what they missed, and why those details matter. The patients were created using MetaHuman in Unreal Engine, with responses triggered through keyword recognition using the Web Speech API.",
         demo: [
             { title: "Visit VirtuCare Simulation", link: "https://dominique-thomas.github.io/virtu-care/" }
         ],
@@ -212,7 +222,7 @@ let data = [
             projectKeywords.instructionalDesign,
             projectKeywords.simulation,
             projectKeywords.ai,
-            projectKeywords.webDesign,
+            projectKeywords.systemsDesign,
             projectKeywords.personal
         ],
         programs: [
@@ -222,8 +232,8 @@ let data = [
             programKeywords.geminiApi,
             programKeywords.firebase            
         ],
-        description: "A browser-based chat simulation where learners build leadership and communication skills through guided mentor interactions.",
-        details: "An interactive leadership simulation where each virtual mentor has their own personality, shaped by their leadership style. Powered by a Gemini-based AI agent connected through API calls, mentors respond in character, sharing their own likes, dislikes, and perspectives, and even sending the occasional image, so conversations feel grounded and engaging. Learners can take a short quiz to discover their own leadership style, and their mentor then offers personalized insights, feedback, and book recommendations based on the results. To keep API costs manageable, a lightweight Firebase database tracks usage and limits the number of AI requests.",        
+        description: "A leadership simulation where learners explore their leadership style with an AI-powered virtual mentor.",
+        details: "I built Mentor Space when I stepped into my first team lead role, partly to explore leadership myself and partly to see how AI could support a learning experience. Learners take a short quiz to identify their leadership style and receive AI-generated insights based on their results. Each session pairs the learner with a randomly selected mentor whose leadership approach emphasizes empathy, communication, diplomacy, or discipline. These approaches shape the mentor's personality, tone, and responses. The mentors use the Gemini API, with a Firebase-backed fallback that switches to prewritten responses when the monthly free prompt limit is reached.",
         demo: [
             { title: "Visit Mentor Space Simulation", link: "https://leadership-ai-project.web.app/" }
         ],
@@ -241,14 +251,16 @@ let data = [
             projectKeywords.instructionalDesign,
             projectKeywords.simulation,
             projectKeywords.ar,
+            projectKeywords.prototyping,
             projectKeywords.personal
         ],
         programs: [
-            programKeywords.canva,
-            programKeywords.webDesign
+            programKeywords.webDesign,
+            programKeywords.aframe,
+            programKeywords.canva
         ],
-        description: "An augmented reality diagnostic tool guiding IT students through collaborative hardware troubleshooting exercises.",
-        details: "Developed as a guided agumented reality (AR) learning experience that helps IT students build analytical troubleshooting skills in a hands-on, exploratory way. Users scan AR markers to reveal system checklists and take notes. Each session concludes with group discussion prompts and mentor-led analysis, reinforcing collaboration and critical thinking. Designed to merge real-world equipment with interactive digital scaffolding for authentic skill development.",
+        description: "An augmented reality tool that guides IT students through the early stages of hardware troubleshooting.",
+        details: "I was interested in using Augmented Reality (AR) to support hands-on learning by bringing instructional guidance into the physical workspace. Learners scan AR markers placed around the workspace to access checklists for power, cables, network, and devices, recording their observations as they inspect each area. At the end of the session, learners receive a summary of their notes to share with classmates or the instructor. An accompanying instructor guide covers setup, marker placement, and how to facilitate the activity in class. The tool was built with A-Frame and AR.js.",
         demo: [
             { title: "Visit TroubleshootAR Prototype", link: "https://dominique-thomas.github.io/troubleshoot-ar/" }
         ],
@@ -264,14 +276,15 @@ let data = [
         year: "2025",
         keywords: [
             projectKeywords.webDesign,
+            projectKeywords.prototyping,
             projectKeywords.personal
         ],
         programs: [
             programKeywords.canva,
             programKeywords.webDesign
         ],
-        description: "A lightweight progressive web app delivering daily affirmations to help users stay positive and focused.",
-        details: "Developed as a mobile-friendly progressive web app (PWA) that displays a new motivational affirmation each day. Built using responsive web design principles for smooth performance across devices, with offline functionality for continuous access. Focused on simplicity, accessibility, and consistent user engagement through minimal design and effortless daily use.",
+        description: "A progressive web app that displays a new affirmation each day.",
+        details: "I built Daily Uplift to experiment with progressive web app development, particularly installation and offline functionality without the need for an app store. I kept the experience simple: one daily affirmation, no navigation, and no accounts. Affirmations cycle without repeating, and the app remembers the user's light or dark theme preference.",
         demo: [
             { title: "Visit Daily Uplift PWA", link: "https://dominique-thomas.github.io/Daily-Uplift/" }
         ],
@@ -296,11 +309,13 @@ let data = [
             programKeywords.webDesign,
             programKeywords.photoshop,
             programKeywords.premierePro,
+            programKeywords.animate,
             programKeywords.audition,
+            programKeywords.elevenlabs,
             programKeywords.scorm
         ],
-        description: "A responsive eLearning site combining tutorials, videos, and interactive simulations for mastering Unanet timesheet workflows.",
-        details: "Developed a comprehensive web-based training system that integrates video tutorials, assessments, and an interactive simulation to simplify Unanet timesheet processes. Designed visuals and interface components in Photoshop, edited and produced narration in Premiere Pro and Audition, and structured content for SCORM compliance to ensure seamless LMS integration. Focused on accessibility, clarity, and user-friendly progression to improve learner confidence and efficiency.",
+        description: "A training website where learners explore and practice Unanet timesheet workflows.",
+        details: "I wanted more flexibility than a traditional authoring tool offered, particularly in how learner progress was tracked and how the simulation worked. To address this, I built a custom course shell with its own SCORM tracking. Within the course, learners watch video tutorials, complete assessments, and practice entering time in a simulated Unanet interface. The simulation was developed in Adobe Animate. Narration was generated using ElevenLabs, audio and video were edited in Premiere Pro and Audition, and visuals were created in Photoshop.",
         demo: [
             { title: "Visit Unanet Training Website", link: "https://dominique-thomas.github.io/unanet-training/" }
         ],
@@ -320,15 +335,16 @@ let data = [
             projectKeywords.multimedia,
             projectKeywords.personal
         ],
-        programs: [
+        programs: [           
             programKeywords.webDesign,
             programKeywords.unity,
             programKeywords.photoshop,
             programKeywords.premierePro,
-            programKeywords.audition
+            programKeywords.audition,
+            programKeywords.elevenlabs
         ],
-        description: "A Unity-based 3D simulation where learners complete household tasks in a virtual home environment.",
-        details: "Developed as an interactive 3D training experience where users complete household prep tasks within a virtual home. Created and textured assets in Photoshop, integrated them into Unity for scene composition and programmed interactivity directly within the Unity environment. Edited supporting audio and video elements in Premiere Pro and Audition. The final simulation is hosted on a custom website, providing learners with a seamless, browser-accessible experience.",
+        description: "A 3D simulation where learners complete household tasks in a virtual home.",
+        details: "I was interested in how 3D environments could support learning tasks that involve navigating a space, interacting with objects, and completing physical routines. I chose pre-dinner preparation as a simple scenario to test these interactions before exploring more complex applications. Learners move through a virtual home and complete a series of household tasks in preparation for dinner. Visual assets and textures were created in Photoshop, the environment and interactions were developed in Unity, and audio and video were edited in Premiere Pro and Audition.",
         demo: [
             { title: "Visit Pre-Dinner Prep Simulation", link: "https://dominique-thomas.github.io/pre-dinner-prep-simulation/" }
         ],
@@ -353,8 +369,8 @@ let data = [
             programKeywords.unity,
             programKeywords.photoshop
         ],
-        description: "A gamified corporate training prototype designed to teach security awareness through interactive decision-making.",
-        details: "Developed as an interactive training prototype using Adobe Captivate and Unity 3D to simulate a virtual office environment. Learners explore departments, identify potential security threats, and receive instant feedback based on their choices. Visual assets were created in Photoshop and integrated to enhance realism and immersion. The project demonstrated how gamification can transform traditional compliance content into an engaging and memorable learning experience.",
+        description: "A game-based prototype where learners explore a virtual office and identify security threats.",
+        details: "For this prototype, I explored an environment-based approach to security awareness training, using a virtual office as the setting. Since I couldn't directly integrate Unity with Captivate at the time, I rendered the office scenes in Unity and imported them into Captivate as still images. Learners explore different office departments, identify potential security risks, and receive immediate feedback on their decisions. Visual assets were refined in Photoshop.",
         demo: [],
         blogPost: "",
         specialNote: true,
