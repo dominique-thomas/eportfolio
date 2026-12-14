@@ -454,6 +454,7 @@ button {
     flex: 3 1 520px;
     aspect-ratio: 16 / 10;
     overflow: hidden;
+    border: 1px solid var(--border);
     border-radius: var(--radius);
     background: var(--tint-strong);
 }
@@ -532,6 +533,7 @@ button {
 .work-thumb {
     aspect-ratio: 16 / 9;
     overflow: hidden;
+    border: 1px solid var(--border);
     border-radius: var(--radius-sm);
     background: var(--tint);
 }

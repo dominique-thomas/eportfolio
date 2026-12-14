@@ -19,7 +19,7 @@ const portfolioOwner = {
     hero: {
         headline: "Hi, I'm Dominique.",
         highlight: "Dominique.",
-        subline: "I design experiences, build tools, and find better ways to make things work."
+        subline: "I explore ideas, design experiences, and build tools to simplify repetitive tasks."
     },
 
     about: [
@@ -90,7 +90,8 @@ const projectKeywords = {
     prototyping: "Rapid Prototyping",
     systemsDesign: "Systems Design",
     workflowDesign: "Workflow Design",
-    toolDevelopment: "Tool Development"
+    toolDevelopment: "Tool Development",
+    accessibility: "Accessibility"
 };
 
 //----------------------------------
@@ -121,13 +122,46 @@ const programKeywords = {
     elevenlabs: "ElevenLabs",
     unreal: "Unreal Engine (MetaHuman)",
     webSpeech: "Web Speech API",
-    aframe: "A-Frame / AR.js"
+    aframe: "A-Frame / AR.js",
+    jszip: "JSZip"
 };
 
 //----------------------------------
 //  Portfolio Projects
 //----------------------------------
 let data = [
+
+     {
+        id: "LEARNER_LENS",
+        featured: true,
+        title: "Learner Lens",
+        year: "2026",
+        keywords: [
+            projectKeywords.instructionalDesign,
+            projectKeywords.elearning,
+            projectKeywords.accessibility,
+            projectKeywords.workflowDesign,
+            projectKeywords.toolDevelopment,
+            projectKeywords.automation,
+            projectKeywords.ux,
+            projectKeywords.personal
+        ],
+        programs: [
+               programKeywords.webDesign,
+               programKeywords.scorm,               
+               programKeywords.jszip
+        ],
+        description: "A browser-based tool that reviews HTML and SCORM courses for possible learning challenges, accessibility issues, and technical problems.",
+        details: "I built Learner Lens to make course reviews more efficient by helping surface potential issues that might otherwise take time to find. It looks at content, learner effort, accessibility, and technical details, including basic SCORM package checks. Findings are highlighted on a live page preview, with options to print or save the review as a PDF. It doesn't replace human review or professional judgment. It catches the details that take time to check by hand, so reviewers can spend that time on the content itself. Everything runs in the browser, so course files are never uploaded or stored.",
+        demo: [
+            { title: "Visit Learner Lens", link: "https://dominique-thomas.github.io/learner-lens/" },
+            { label: "Sample course (ZIP)", link: "https://dominique-thomas.github.io/learner-lens/sample-course/house_care_basics_scorm.zip" }
+        ],
+        blogPost: "https://softstack-notes.hashnode.dev/learner-lens-an-approach-to-course-reviews",
+        specialNote: false,
+        videoUrls: [],
+        imageRange: 6
+    },
 
     {
         id: "MICRO_SNAP",
