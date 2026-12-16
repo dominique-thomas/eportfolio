@@ -152,7 +152,7 @@ let data = [
                programKeywords.jszip
         ],
         description: "A browser-based tool that reviews HTML and SCORM courses for possible learning challenges, accessibility issues, and technical problems.",
-        details: "I built Learner Lens to make course reviews more efficient by helping surface potential issues that might otherwise take time to find. It looks at content, learner effort, accessibility, and technical details, including basic SCORM package checks. Findings are highlighted on a live page preview, with options to print or save the review as a PDF. It doesn't replace human review or professional judgment. It catches the details that take time to check by hand, so reviewers can spend that time on the content itself. Everything runs in the browser, so course files are never uploaded or stored.",
+        details: "Learner Lens is a browser-based tool that helps course developers identify opportunities to improve their online learning experiences. It reviews HTML courses and SCORM packages, offering observations on learning design and technical considerations. Its recommendations are intended to support the review process and inform design decisions, while leaving room for the context, audience, and learning goals of each course.",
         demo: [
             { title: "Visit Learner Lens", link: "https://dominique-thomas.github.io/learner-lens/" },
             { label: "Sample course (ZIP)", link: "https://dominique-thomas.github.io/learner-lens/sample-course/house_care_basics_scorm.zip" }
