@@ -17,6 +17,6 @@ This project serves as a professional portfolio, demonstrating a broad skill set
 Created by **Dominique Thomas**  
 [github.com/dominique-thomas](https://github.com/dominique-thomas)
 
-## License  
+## Usage  
 **Copyright (c) 2024 dominique-thomas**  
 This project is shared publicly for demonstration and educational purposes only. Reuse, redistribution, or republishing of any source code or assets is not permitted without explicit permission from the author.
