@@ -130,6 +130,33 @@ const programKeywords = {
 //  Portfolio Projects
 //----------------------------------
 let data = [
+    {
+        id: "QUICK_STEP",
+        featured: true,
+        title: "QuickStep Builder",
+        year: "2026",
+        keywords: [
+            projectKeywords.instructionalDesign,
+            projectKeywords.elearning,
+            projectKeywords.workflowDesign,
+            projectKeywords.toolDevelopment,
+            projectKeywords.ux,
+            projectKeywords.personal
+        ],
+        programs: [
+            programKeywords.webDesign
+        ],
+        description: "A browser-based tool that turns screenshots into step-by-step procedural guides with interactive walkthroughs and printable instructions.",
+        details: "QuickStep Builder is a browser-based tool for creating visual, step-by-step guides from screenshots. Authors can mark interactive hotspots, add concise instructions, and arrange steps into a guided walkthrough. Each guide can be exported as a standalone HTML file with both an interactive view and a printable written version, giving readers the flexibility to follow procedures in the way that works best for them.",
+        demo: [
+            { title: "Visit QuickStep Builder", link: "https://dominique-thomas.github.io/quickstep-builder" },
+            { label: "Sample guide", link: "https://dominique-thomas.github.io/quickstep-builder/sample-guide/share-a-folder-with-your-team.html" }
+        ],
+        blogPost: "https://softstack-notes.hashnode.dev/quickstep-builder-a-flexible-approach-to-step-by-step-guides",
+        specialNote: false,
+        videoUrls: [],
+        imageRange: 5
+     },    
 
      {
         id: "LEARNER_LENS",
